@@ -1,0 +1,3 @@
+- Chat de noticias: 
+  - El usuario podra preguntar por las noticias de actualidad
+- En el backend se hara la busqueda en base a las fuentes establecidas para las notificas dando prioridad a los parametros establecidos
